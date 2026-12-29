@@ -6,6 +6,7 @@
 [ext_resource type="AudioStream" uid="uid://xxrrcux74pt4" path="res://assets/audio/sound/ship_damage/ship_damage.wav" id="4_mi6ka"]
 [ext_resource type="Texture2D" uid="uid://c6lslv6mc0oy3" path="res://assets/images/ship/ship_wake_particle.png" id="11_yy8k2"]
 [ext_resource type="Texture2D" uid="uid://cfdfpuivgxput" path="res://assets/images/ship/smoke_particle.png" id="12_vokgj"]
+[ext_resource type="Script" uid="uid://bjm58b06kh52o" path="res://src/ship/nickname_label.gd" id="13_label"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3u3v2"]
 bg_color = Color(0, 0, 0, 0.501961)
@@ -136,14 +137,17 @@ show_percentage = false
 metadata/_edit_use_anchors_ = true
 
 [node name="NicknameLabel" type="Label" parent="ControlParent"]
+process_mode = 3
 offset_left = -84.0
 offset_top = -59.0
 offset_right = 85.0
 offset_bottom = -33.0
+pivot_offset_ratio = Vector2(0.5, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 8
 text = "WWWWWWWWWW"
 horizontal_alignment = 1
+script = ExtResource("13_label")
 metadata/_edit_use_anchors_ = true
 
 [node name="LeftCannons" parent="." instance=ExtResource("4_dkwe4")]
